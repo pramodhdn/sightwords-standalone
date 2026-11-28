@@ -1,0 +1,44 @@
+{
+  "title": "Colors",
+  "description": "Color words, each with a matching dot.",
+  "emoji": "🎨",
+  "level": 130,
+  "words": [
+    {
+      "text": "red",
+      "emoji": "🔴"
+    },
+    {
+      "text": "blue",
+      "emoji": "🔵"
+    },
+    {
+      "text": "green",
+      "emoji": "🟢"
+    },
+    {
+      "text": "yellow",
+      "emoji": "🟡"
+    },
+    {
+      "text": "orange",
+      "emoji": "🟠"
+    },
+    {
+      "text": "purple",
+      "emoji": "🟣"
+    },
+    {
+      "text": "brown",
+      "emoji": "🟤"
+    },
+    {
+      "text": "black",
+      "emoji": "⚫"
+    },
+    {
+      "text": "white",
+      "emoji": "⚪"
+    }
+  ]
+}

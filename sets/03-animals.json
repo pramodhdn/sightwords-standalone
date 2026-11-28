@@ -1,0 +1,120 @@
+{
+  "title": "Animals",
+  "description": "Pets, farm animals and wild animals.",
+  "emoji": "🐶",
+  "level": 140,
+  "words": [
+    {
+      "text": "cat",
+      "emoji": "🐈"
+    },
+    {
+      "text": "dog",
+      "emoji": "🐕"
+    },
+    {
+      "text": "fish",
+      "emoji": "🐟"
+    },
+    {
+      "text": "bird",
+      "emoji": "🐦"
+    },
+    {
+      "text": "cow",
+      "emoji": "🐄"
+    },
+    {
+      "text": "pig",
+      "emoji": "🐖"
+    },
+    {
+      "text": "horse",
+      "emoji": "🐎"
+    },
+    {
+      "text": "duck",
+      "emoji": "🦆"
+    },
+    {
+      "text": "hen",
+      "emoji": "🐔"
+    },
+    {
+      "text": "sheep",
+      "emoji": "🐑"
+    },
+    {
+      "text": "goat",
+      "emoji": "🐐"
+    },
+    {
+      "text": "frog",
+      "emoji": "🐸"
+    },
+    {
+      "text": "rabbit",
+      "emoji": "🐇"
+    },
+    {
+      "text": "mouse",
+      "emoji": "🐁"
+    },
+    {
+      "text": "bee",
+      "emoji": "🐝"
+    },
+    {
+      "text": "ant",
+      "emoji": "🐜"
+    },
+    {
+      "text": "owl",
+      "emoji": "🦉"
+    },
+    {
+      "text": "fox",
+      "emoji": "🦊"
+    },
+    {
+      "text": "bear",
+      "emoji": "🐻"
+    },
+    {
+      "text": "lion",
+      "emoji": "🦁"
+    },
+    {
+      "text": "tiger",
+      "emoji": "🐅"
+    },
+    {
+      "text": "monkey",
+      "emoji": "🐒"
+    },
+    {
+      "text": "elephant",
+      "emoji": "🐘"
+    },
+    {
+      "text": "turtle",
+      "emoji": "🐢"
+    },
+    {
+      "text": "snake",
+      "emoji": "🐍"
+    },
+    {
+      "text": "whale",
+      "emoji": "🐋"
+    },
+    {
+      "text": "butterfly",
+      "emoji": "🦋"
+    },
+    {
+      "text": "spider",
+      "emoji": "🕷️"
+    }
+  ]
+}

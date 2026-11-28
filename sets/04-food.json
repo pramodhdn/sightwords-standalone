@@ -1,0 +1,104 @@
+{
+  "title": "Food",
+  "description": "Things to eat and drink.",
+  "emoji": "🍎",
+  "level": 150,
+  "words": [
+    {
+      "text": "apple",
+      "emoji": "🍎"
+    },
+    {
+      "text": "banana",
+      "emoji": "🍌"
+    },
+    {
+      "text": "grapes",
+      "emoji": "🍇"
+    },
+    {
+      "text": "orange",
+      "emoji": "🍊"
+    },
+    {
+      "text": "lemon",
+      "emoji": "🍋"
+    },
+    {
+      "text": "mango",
+      "emoji": "🥭"
+    },
+    {
+      "text": "pear",
+      "emoji": "🍐"
+    },
+    {
+      "text": "cherry",
+      "emoji": "🍒"
+    },
+    {
+      "text": "carrot",
+      "emoji": "🥕"
+    },
+    {
+      "text": "corn",
+      "emoji": "🌽"
+    },
+    {
+      "text": "tomato",
+      "emoji": "🍅"
+    },
+    {
+      "text": "potato",
+      "emoji": "🥔"
+    },
+    {
+      "text": "bread",
+      "emoji": "🍞"
+    },
+    {
+      "text": "egg",
+      "emoji": "🥚"
+    },
+    {
+      "text": "cheese",
+      "emoji": "🧀"
+    },
+    {
+      "text": "milk",
+      "emoji": "🥛"
+    },
+    {
+      "text": "rice",
+      "emoji": "🍚"
+    },
+    {
+      "text": "pizza",
+      "emoji": "🍕"
+    },
+    {
+      "text": "cake",
+      "emoji": "🎂"
+    },
+    {
+      "text": "cookie",
+      "emoji": "🍪"
+    },
+    {
+      "text": "ice cream",
+      "emoji": "🍦"
+    },
+    {
+      "text": "honey",
+      "emoji": "🍯"
+    },
+    {
+      "text": "juice",
+      "emoji": "🧃"
+    },
+    {
+      "text": "nut",
+      "emoji": "🥜"
+    }
+  ]
+}

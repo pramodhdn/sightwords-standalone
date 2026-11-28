@@ -1,0 +1,60 @@
+{
+  "title": "First sentences",
+  "description": "Very short sentences, three to five words.",
+  "emoji": "💬",
+  "level": 350,
+  "talk": [
+    "Point to each word as you read the sentence together.",
+    "Ask: who or what is the sentence about?"
+  ],
+  "words": [
+    {
+      "text": "I see a cat.",
+      "emoji": "🐱"
+    },
+    {
+      "text": "The dog can run.",
+      "emoji": "🐕"
+    },
+    {
+      "text": "We go to the park.",
+      "emoji": "🛝"
+    },
+    {
+      "text": "She has a red hat.",
+      "emoji": "🎩"
+    },
+    {
+      "text": "He can jump up.",
+      "emoji": "🤸"
+    },
+    {
+      "text": "Look at the big sun.",
+      "emoji": "☀️"
+    },
+    {
+      "text": "The fish is in the water.",
+      "emoji": "🐟"
+    },
+    {
+      "text": "I like my bike.",
+      "emoji": "🚲"
+    },
+    {
+      "text": "We eat an apple.",
+      "emoji": "🍎"
+    },
+    {
+      "text": "The bus is big.",
+      "emoji": "🚌"
+    },
+    {
+      "text": "I can see a frog.",
+      "emoji": "🐸"
+    },
+    {
+      "text": "Mom has a cup.",
+      "emoji": "☕"
+    }
+  ]
+}

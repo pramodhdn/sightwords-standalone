@@ -1,0 +1,80 @@
+{
+  "title": "Things that go",
+  "description": "Cars, trucks, trains and more.",
+  "emoji": "🚗",
+  "level": 150,
+  "words": [
+    {
+      "text": "car",
+      "emoji": "🚗"
+    },
+    {
+      "text": "bus",
+      "emoji": "🚌"
+    },
+    {
+      "text": "truck",
+      "emoji": "🚚"
+    },
+    {
+      "text": "train",
+      "emoji": "🚆"
+    },
+    {
+      "text": "plane",
+      "emoji": "✈️"
+    },
+    {
+      "text": "boat",
+      "emoji": "⛵"
+    },
+    {
+      "text": "ship",
+      "emoji": "🚢"
+    },
+    {
+      "text": "bike",
+      "emoji": "🚲"
+    },
+    {
+      "text": "rocket",
+      "emoji": "🚀"
+    },
+    {
+      "text": "tractor",
+      "emoji": "🚜"
+    },
+    {
+      "text": "helicopter",
+      "emoji": "🚁"
+    },
+    {
+      "text": "taxi",
+      "emoji": "🚕"
+    },
+    {
+      "text": "scooter",
+      "emoji": "🛴"
+    },
+    {
+      "text": "ambulance",
+      "emoji": "🚑"
+    },
+    {
+      "text": "fire truck",
+      "emoji": "🚒"
+    },
+    {
+      "text": "police car",
+      "emoji": "🚓"
+    },
+    {
+      "text": "wheel",
+      "emoji": "🛞"
+    },
+    {
+      "text": "road",
+      "emoji": "🛣️"
+    }
+  ]
+}

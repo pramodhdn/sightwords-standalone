@@ -1,0 +1,88 @@
+{
+  "title": "Feelings and actions",
+  "description": "How we feel and things we do.",
+  "emoji": "😀",
+  "level": 170,
+  "words": [
+    {
+      "text": "happy",
+      "emoji": "😀"
+    },
+    {
+      "text": "sad",
+      "emoji": "😢"
+    },
+    {
+      "text": "angry",
+      "emoji": "😠"
+    },
+    {
+      "text": "sleepy",
+      "emoji": "😴"
+    },
+    {
+      "text": "sick",
+      "emoji": "🤒"
+    },
+    {
+      "text": "silly",
+      "emoji": "🤪"
+    },
+    {
+      "text": "love",
+      "emoji": "🥰"
+    },
+    {
+      "text": "cry",
+      "emoji": "😭"
+    },
+    {
+      "text": "laugh",
+      "emoji": "😂"
+    },
+    {
+      "text": "wave",
+      "emoji": "👋"
+    },
+    {
+      "text": "clap",
+      "emoji": "👏"
+    },
+    {
+      "text": "run",
+      "emoji": "🏃"
+    },
+    {
+      "text": "walk",
+      "emoji": "🚶"
+    },
+    {
+      "text": "swim",
+      "emoji": "🏊"
+    },
+    {
+      "text": "dance",
+      "emoji": "💃"
+    },
+    {
+      "text": "sing",
+      "emoji": "🎤"
+    },
+    {
+      "text": "read",
+      "emoji": "📖"
+    },
+    {
+      "text": "write",
+      "emoji": "✍️"
+    },
+    {
+      "text": "eat",
+      "emoji": "🍽️"
+    },
+    {
+      "text": "sleep",
+      "emoji": "🛌"
+    }
+  ]
+}

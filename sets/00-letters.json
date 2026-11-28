@@ -1,0 +1,116 @@
+{
+  "title": "Letters Aa to Zz",
+  "description": "Capital and small letters, each with a picture that starts with that letter.",
+  "emoji": "🔤",
+  "level": 10,
+  "talk": [
+    "Say the letter's name, then the first sound of its picture word together.",
+    "Look for the letter on signs, packages and books today."
+  ],
+  "words": [
+    {
+      "text": "Aa",
+      "emoji": "🍎"
+    },
+    {
+      "text": "Bb",
+      "emoji": "🐻"
+    },
+    {
+      "text": "Cc",
+      "emoji": "🐱"
+    },
+    {
+      "text": "Dd",
+      "emoji": "🐶"
+    },
+    {
+      "text": "Ee",
+      "emoji": "🐘"
+    },
+    {
+      "text": "Ff",
+      "emoji": "🐟"
+    },
+    {
+      "text": "Gg",
+      "emoji": "🍇"
+    },
+    {
+      "text": "Hh",
+      "emoji": "🏠"
+    },
+    {
+      "text": "Ii",
+      "emoji": "🍦"
+    },
+    {
+      "text": "Jj",
+      "emoji": "🧃"
+    },
+    {
+      "text": "Kk",
+      "emoji": "🔑"
+    },
+    {
+      "text": "Ll",
+      "emoji": "🦁"
+    },
+    {
+      "text": "Mm",
+      "emoji": "🌙"
+    },
+    {
+      "text": "Nn",
+      "emoji": "🥜"
+    },
+    {
+      "text": "Oo",
+      "emoji": "🐙"
+    },
+    {
+      "text": "Pp",
+      "emoji": "🐖"
+    },
+    {
+      "text": "Qq",
+      "emoji": "👸"
+    },
+    {
+      "text": "Rr",
+      "emoji": "🌈"
+    },
+    {
+      "text": "Ss",
+      "emoji": "☀️"
+    },
+    {
+      "text": "Tt",
+      "emoji": "🐢"
+    },
+    {
+      "text": "Uu",
+      "emoji": "☂️"
+    },
+    {
+      "text": "Vv",
+      "emoji": "🎻"
+    },
+    {
+      "text": "Ww",
+      "emoji": "🍉"
+    },
+    {
+      "text": "Xx",
+      "emoji": "❌"
+    },
+    {
+      "text": "Yy",
+      "emoji": "🪀"
+    },
+    {
+      "text": "Zz",
+      "emoji": "🦓"
+    }
+  ]
+}

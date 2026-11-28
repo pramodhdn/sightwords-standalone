@@ -1,0 +1,120 @@
+{
+  "title": "At home",
+  "description": "Everyday things around the house.",
+  "emoji": "🏠",
+  "level": 160,
+  "words": [
+    {
+      "text": "house",
+      "emoji": "🏠"
+    },
+    {
+      "text": "door",
+      "emoji": "🚪"
+    },
+    {
+      "text": "window",
+      "emoji": "🪟"
+    },
+    {
+      "text": "bed",
+      "emoji": "🛏️"
+    },
+    {
+      "text": "chair",
+      "emoji": "🪑"
+    },
+    {
+      "text": "key",
+      "emoji": "🔑"
+    },
+    {
+      "text": "clock",
+      "emoji": "⏰"
+    },
+    {
+      "text": "book",
+      "emoji": "📖"
+    },
+    {
+      "text": "ball",
+      "emoji": "⚽"
+    },
+    {
+      "text": "cup",
+      "emoji": "🥤"
+    },
+    {
+      "text": "spoon",
+      "emoji": "🥄"
+    },
+    {
+      "text": "fork",
+      "emoji": "🍴"
+    },
+    {
+      "text": "plate",
+      "emoji": "🍽️"
+    },
+    {
+      "text": "phone",
+      "emoji": "📱"
+    },
+    {
+      "text": "light",
+      "emoji": "💡"
+    },
+    {
+      "text": "bag",
+      "emoji": "🎒"
+    },
+    {
+      "text": "box",
+      "emoji": "📦"
+    },
+    {
+      "text": "shoe",
+      "emoji": "👟"
+    },
+    {
+      "text": "hat",
+      "emoji": "🧢"
+    },
+    {
+      "text": "sock",
+      "emoji": "🧦"
+    },
+    {
+      "text": "shirt",
+      "emoji": "👕"
+    },
+    {
+      "text": "soap",
+      "emoji": "🧼"
+    },
+    {
+      "text": "bath",
+      "emoji": "🛁"
+    },
+    {
+      "text": "umbrella",
+      "emoji": "☂️"
+    },
+    {
+      "text": "pencil",
+      "emoji": "✏️"
+    },
+    {
+      "text": "scissors",
+      "emoji": "✂️"
+    },
+    {
+      "text": "toy",
+      "emoji": "🧸"
+    },
+    {
+      "text": "gift",
+      "emoji": "🎁"
+    }
+  ]
+}

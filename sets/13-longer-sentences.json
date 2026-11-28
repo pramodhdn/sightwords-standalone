@@ -1,0 +1,44 @@
+{
+  "title": "Longer sentences",
+  "description": "Sentences with six to ten words.",
+  "emoji": "📝",
+  "level": 480,
+  "talk": [
+    "Read the sentence together, then close the book and say it in your own words.",
+    "Ask: what happened first? What do you think comes next?"
+  ],
+  "words": [
+    {
+      "text": "The little bird sat on the green tree.",
+      "emoji": "🐦"
+    },
+    {
+      "text": "My dog likes to run and play in the park.",
+      "emoji": "🐕"
+    },
+    {
+      "text": "We went to the farm to see the cows and pigs.",
+      "emoji": "🐄"
+    },
+    {
+      "text": "The big yellow bus took us to school.",
+      "emoji": "🚌"
+    },
+    {
+      "text": "She put on her boots because it was raining.",
+      "emoji": "🌧️"
+    },
+    {
+      "text": "The sun came up and the flowers began to open.",
+      "emoji": "🌻"
+    },
+    {
+      "text": "Dad made a big pot of soup for dinner.",
+      "emoji": "🍲"
+    },
+    {
+      "text": "The rabbit hopped across the grass to find a carrot.",
+      "emoji": "🐇"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "title": "My body",
+  "description": "Parts of the body.",
+  "emoji": "👋",
+  "level": 140,
+  "words": [
+    {
+      "text": "eye",
+      "emoji": "👁️"
+    },
+    {
+      "text": "ear",
+      "emoji": "👂"
+    },
+    {
+      "text": "nose",
+      "emoji": "👃"
+    },
+    {
+      "text": "mouth",
+      "emoji": "👄"
+    },
+    {
+      "text": "tooth",
+      "emoji": "🦷"
+    },
+    {
+      "text": "tongue",
+      "emoji": "👅"
+    },
+    {
+      "text": "hand",
+      "emoji": "✋"
+    },
+    {
+      "text": "foot",
+      "emoji": "🦶"
+    },
+    {
+      "text": "leg",
+      "emoji": "🦵"
+    },
+    {
+      "text": "arm",
+      "emoji": "💪"
+    },
+    {
+      "text": "heart",
+      "emoji": "❤️"
+    },
+    {
+      "text": "bone",
+      "emoji": "🦴"
+    }
+  ]
+}

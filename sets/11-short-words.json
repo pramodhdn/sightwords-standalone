@@ -1,0 +1,104 @@
+{
+  "title": "Short words",
+  "description": "Short words you can sound out (cat, sit, hop).",
+  "emoji": "🐱",
+  "level": 100,
+  "words": [
+    {
+      "text": "cat",
+      "emoji": "🐱"
+    },
+    {
+      "text": "dog",
+      "emoji": "🐶"
+    },
+    {
+      "text": "sun",
+      "emoji": "☀️"
+    },
+    {
+      "text": "hat",
+      "emoji": "🎩"
+    },
+    {
+      "text": "bed",
+      "emoji": "🛏️"
+    },
+    {
+      "text": "cup",
+      "emoji": "🥤"
+    },
+    {
+      "text": "bus",
+      "emoji": "🚌"
+    },
+    {
+      "text": "pig",
+      "emoji": "🐖"
+    },
+    {
+      "text": "hen",
+      "emoji": "🐔"
+    },
+    {
+      "text": "fox",
+      "emoji": "🦊"
+    },
+    {
+      "text": "bug",
+      "emoji": "🐛"
+    },
+    {
+      "text": "pen",
+      "emoji": "🖊️"
+    },
+    {
+      "text": "box",
+      "emoji": "📦"
+    },
+    {
+      "text": "web",
+      "emoji": "🕸️"
+    },
+    {
+      "text": "van",
+      "emoji": "🚐"
+    },
+    {
+      "text": "log",
+      "emoji": "🪵"
+    },
+    {
+      "text": "mop",
+      "emoji": "🧹"
+    },
+    {
+      "text": "jam",
+      "emoji": "🍓"
+    },
+    {
+      "text": "net",
+      "emoji": "🥅"
+    },
+    {
+      "text": "map",
+      "emoji": "🗺️"
+    },
+    {
+      "text": "pot",
+      "emoji": "🍲"
+    },
+    {
+      "text": "fan",
+      "emoji": "🪭"
+    },
+    {
+      "text": "bat",
+      "emoji": "🦇"
+    },
+    {
+      "text": "rat",
+      "emoji": "🐀"
+    }
+  ]
+}

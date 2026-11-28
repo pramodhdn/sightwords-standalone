@@ -1,0 +1,96 @@
+{
+  "title": "Nature",
+  "description": "Plants, weather and the sky.",
+  "emoji": "🌳",
+  "level": 150,
+  "words": [
+    {
+      "text": "tree",
+      "emoji": "🌳"
+    },
+    {
+      "text": "leaf",
+      "emoji": "🍃"
+    },
+    {
+      "text": "flower",
+      "emoji": "🌼"
+    },
+    {
+      "text": "plant",
+      "emoji": "🪴"
+    },
+    {
+      "text": "seed",
+      "emoji": "🌱"
+    },
+    {
+      "text": "rose",
+      "emoji": "🌹"
+    },
+    {
+      "text": "mushroom",
+      "emoji": "🍄"
+    },
+    {
+      "text": "cactus",
+      "emoji": "🌵"
+    },
+    {
+      "text": "sun",
+      "emoji": "☀️"
+    },
+    {
+      "text": "moon",
+      "emoji": "🌙"
+    },
+    {
+      "text": "star",
+      "emoji": "⭐"
+    },
+    {
+      "text": "cloud",
+      "emoji": "☁️"
+    },
+    {
+      "text": "rain",
+      "emoji": "🌧️"
+    },
+    {
+      "text": "snow",
+      "emoji": "❄️"
+    },
+    {
+      "text": "rainbow",
+      "emoji": "🌈"
+    },
+    {
+      "text": "fire",
+      "emoji": "🔥"
+    },
+    {
+      "text": "water",
+      "emoji": "💧"
+    },
+    {
+      "text": "wave",
+      "emoji": "🌊"
+    },
+    {
+      "text": "mountain",
+      "emoji": "⛰️"
+    },
+    {
+      "text": "rock",
+      "emoji": "🪨"
+    },
+    {
+      "text": "shell",
+      "emoji": "🐚"
+    },
+    {
+      "text": "nest",
+      "emoji": "🪺"
+    }
+  ]
+}
